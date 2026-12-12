@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt | Rečni biro — Idrija</title>
+  <meta name="description" content="Stopite v stik z organizacijo Rečni biro iz Idrije prek spletnega obrazca.">
+  <meta property="og:title" content="Kontakt — Rečni biro">
+  <meta property="og:description" content="Pošljite povpraševanje za hidrološke meritve ali terensko svetovanje v Idriji.">
+  <link rel="stylesheet" href="slog.css">
+</head>
+<body>
+  <header class="glava">
+    <div class="vsebnik glava-notranjost">
+      <div class="znamka-skupina">
+        <a href="index.html" class="logotip">
+          <span class="ikona-reka"></span>
+          <span>Rečni biro</span>
+        </a>
+        <div class="oznake-podrocij">
+          <span class="znacka">hidrologija</span>
+          <span class="znacka">vodotoki</span>
+        </div>
+      </div>
+
+      <nav class="navigacija" aria-label="Glavni meni">
+        <a href="index.html">&lt;Home&gt;</a>
+        <a href="about.html">&lt;About&gt;</a>
+        <a href="preference.html">&lt;Preference&gt;</a>
+        <a href="kontakt.html" class="trenutna">&lt;Kontakt&gt;</a>
+      </nav>
+
+      <a href="kontakt.html" class="gumb-glava">stopi v stik</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="podstran-uvod">
+      <div class="vsebnik kontakt-mreza">
+        <div>
+          <span class="nadnaslov-znacka">KONTAKT</span>
+          <h1>Pogovorimo se o vašem projektu</h1>
+          <p class="uvodni-opis">
+            Pišite nam za terenski ogled v Idriji, pripravo hidrološkega poročila ali strokovno sodelovanje.
+          </p>
+          <div class="kontakt-podatki">
+            <p><strong>Lokacija:</strong> Vodnikova ulica 12, 5280 Idrija</p>
+            <p><strong>E-pošta:</strong> info@recni-biro.si</p>
+          </div>
+        </div>
+
+        <form class="obrazec" action="mailto:info@recni-biro.si" method="post" enctype="text/plain">
+          <div class="polje-skupina">
+            <label for="ime">Ime in priimek *</label>
+            <input type="text" id="ime" name="ime" required placeholder="Vnesite vaše ime">
+          </div>
+
+          <div class="polje-skupina">
+            <label for="eposta">E-poštni naslov *</label>
+            <input type="email" id="eposta" name="eposta" required placeholder="ime@primer.si">
+          </div>
+
+          <div class="polje-skupina">
+            <label for="sporocilo">Sporočilo</label>
+            <textarea id="sporocilo" name="sporocilo" rows="5" placeholder="Opišite vaše vprašanje ali lokacijo vodotoka..."></textarea>
+          </div>
+
+          <button type="submit" class="gumb-limeta">pošlji sporočilo &rarr;</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="noga">
+    <div class="vsebnik noga-notranjost">
+      <span>Rečni biro &middot; Idrija</span>
+      <span>Avtor: Blaž Škof</span>
+    </div>
+  </footer>
+</body>
+</html>
