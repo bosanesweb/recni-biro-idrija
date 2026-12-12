@@ -1,0 +1,471 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  background-color: #121519;
+  color: #f3f5f7;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.55;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.vsebnik {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* GLAVA IN MENI */
+.glava {
+  background-color: #121519;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 20px 0;
+}
+
+.glava-notranjost {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.znamka-skupina {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logotip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.ikona-reka {
+  width: 16px;
+  height: 16px;
+  background: linear-gradient(135deg, #d9f45f 0%, #7d4cff 100%);
+  transform: skewX(-18deg);
+  display: inline-block;
+}
+
+.oznake-podrocij {
+  display: flex;
+  gap: 6px;
+}
+
+.znacka {
+  font-size: 0.72rem;
+  color: #a9b2bd;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  padding: 2px 10px;
+}
+
+.navigacija {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.navigacija a {
+  font-size: 0.88rem;
+  color: #c8d0d8;
+  transition: color 0.2s ease;
+}
+
+.navigacija a:hover,
+.navigacija a.trenutna {
+  color: #d9f45f;
+  font-weight: 600;
+}
+
+.gumb-glava {
+  background-color: #d9f45f;
+  color: #121519;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 2px;
+  transition: background-color 0.2s ease;
+}
+
+.gumb-glava:hover {
+  background-color: #e4fa7d;
+}
+
+/* HERO SEKCIJA (VZOREC AUXILITY) */
+.hero {
+  position: relative;
+  background-color: #121519;
+  padding: 72px 0 84px;
+  overflow: hidden;
+}
+
+.hero-mreza {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-vsebina h1 {
+  font-size: clamp(3rem, 6.2vw, 5.1rem);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  color: #d9f45f;
+  margin-bottom: 24px;
+}
+
+.hero-podnaslov {
+  font-size: 1.05rem;
+  color: #d2d8e0;
+  max-width: 520px;
+  margin-bottom: 34px;
+}
+
+.gumb-limeta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #d9f45f;
+  color: #121519;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.gumb-limeta:hover {
+  background-color: #e5fb7e;
+  transform: translateY(-1px);
+}
+
+/* DEKORATIVNI PRELIVI PO VZORCU AUXILITY */
+.hero-vizual {
+  position: relative;
+  height: 340px;
+  width: 100%;
+}
+
+.svetlobni-snop-zelen {
+  position: absolute;
+  bottom: -40px;
+  left: -40px;
+  width: 260px;
+  height: 210px;
+  background: linear-gradient(135deg, rgba(217, 244, 95, 0.72) 0%, rgba(18, 21, 25, 0) 75%);
+}
+
+.svetlobni-snop-vijolicen {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 210px;
+  height: 290px;
+  background: linear-gradient(180deg, rgba(114, 62, 235, 0.75) 0%, rgba(18, 21, 25, 0.1) 100%);
+}
+
+.geometrija-kocka {
+  position: absolute;
+  top: 6px;
+  right: 95px;
+  width: 54px;
+  height: 54px;
+  background: linear-gradient(135deg, #8b5cf6, #4c1d95);
+  transform: rotate(24deg);
+  box-shadow: 12px 12px 0 rgba(109, 40, 217, 0.45);
+}
+
+.geometrija-kapsula {
+  position: absolute;
+  bottom: 45px;
+  right: 10px;
+  width: 48px;
+  height: 76px;
+  border-radius: 24px;
+  background: linear-gradient(145deg, #34d399, #065f46);
+  transform: rotate(-28deg);
+}
+
+/* SPODNJI VIJOLIČNI PAS NA NASLOVNICI */
+.spodnji-pas {
+  background: radial-gradient(circle at 20% 25%, #37255c 0%, #191726 55%, #13151a 100%);
+  padding: 76px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.spodnji-mreza {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.geometrija-kocka-mala {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, #8b5cf6, #5b21b6);
+  transform: rotate(-18deg);
+  margin-bottom: 24px;
+}
+
+.spodnji-opis h2 {
+  font-size: clamp(1.9rem, 3.5vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.15;
+  margin-bottom: 18px;
+  color: #ffffff;
+}
+
+.spodnji-opis p {
+  color: #c3cad4;
+  max-width: 460px;
+  margin-bottom: 28px;
+  font-size: 0.96rem;
+}
+
+.gumb-vijolicen {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(90deg, #8b5cf6 0%, #6d28d9 100%);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 13px 28px;
+  border-radius: 2px;
+}
+
+.predogled-kartica {
+  background-color: #161922;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.predogled-slika {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.predogled-oznaka {
+  display: inline-block;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: #d9f45f;
+  margin-bottom: 10px;
+}
+
+.predogled-besedilo p {
+  font-size: 0.9rem;
+  color: #cfd6df;
+  margin-bottom: 16px;
+}
+
+.povezava-vijolicna {
+  font-size: 0.88rem;
+  color: #a78bfa;
+  font-weight: 600;
+}
+
+/* PODSTRANI (ABOUT, PREFERENCE, KONTAKT) */
+.podstran-uvod {
+  padding: 68px 0 88px;
+  background: radial-gradient(circle at 85% 15%, rgba(91, 33, 182, 0.28) 0%, #121519 50%);
+}
+
+.nadnaslov-znacka {
+  display: inline-block;
+  font-size: 0.76rem;
+  letter-spacing: 0.1em;
+  color: #d9f45f;
+  margin-bottom: 12px;
+}
+
+.podstran-uvod h1 {
+  font-size: clamp(2.1rem, 4.2vw, 3.3rem);
+  font-weight: 500;
+  line-height: 1.12;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.uvodni-opis {
+  color: #c8d0d8;
+  max-width: 620px;
+  margin-bottom: 36px;
+}
+
+.dva-stolpca {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.besedilo-blok p {
+  color: #d0d7df;
+  margin-bottom: 20px;
+  font-size: 1.02rem;
+}
+
+.okvir-slike img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* PREFERENCE: TRI IZBIRE V VRSTI, NA OZKEM ENA POD DRUGO */
+.tri-izbire {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.kartica-izbira {
+  background-color: #181c23;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 3px solid #d9f45f;
+  padding: 28px 24px;
+}
+
+.stevilka-izbire {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #a78bfa;
+  margin-bottom: 12px;
+}
+
+.kartica-izbira h2 {
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.kartica-izbira p {
+  color: #c6ced8;
+  font-size: 0.95rem;
+}
+
+/* KONTAKTNI OBRAZEC */
+.kontakt-mreza {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.kontakt-podatki p {
+  color: #d0d7df;
+  margin-bottom: 10px;
+}
+
+.obrazec {
+  background-color: #181c23;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 32px;
+}
+
+.polje-skupina {
+  margin-bottom: 20px;
+}
+
+.polje-skupina label {
+  display: block;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+  margin-bottom: 8px;
+}
+
+.polje-skupina input,
+.polje-skupina textarea {
+  width: 100%;
+  background-color: #121519;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  padding: 12px 14px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  border-radius: 2px;
+}
+
+.polje-skupina input:focus,
+.polje-skupina textarea:focus {
+  outline: none;
+  border-color: #d9f45f;
+}
+
+/* NOGA */
+.noga {
+  background-color: #0e1014;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 24px 0;
+  font-size: 0.88rem;
+  color: #9aa4b2;
+}
+
+.noga-notranjost {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* ODZIVNOST ZA OZKE ZASLONE (BREZ VODORAVNEGA DRSENJA) */
+@media (max-width: 860px) {
+  .hero-mreza,
+  .spodnji-mreza,
+  .dva-stolpca,
+  .tri-izbire,
+  .kontakt-mreza,
+  .predogled-kartica {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-vizual {
+    height: 220px;
+  }
+
+  .oznake-podrocij {
+    display: none;
+  }
+
+  .navigacija {
+    gap: 14px;
+  }
+}
